@@ -22,7 +22,7 @@ export const conferenceDates = [
     {
         date: "27 November - 26 December 2026",
         title: "Regular Wave Payment Registration",
-        status: "not yet"
+        status: "now"
     },
     {
         date: "16 January 2027",
