@@ -9,6 +9,7 @@ import { SponsorsSection } from "@/components/sponsors/sponsors-section"
 import { ThemesSection } from "@/components/themes/themes-section"
 import { SiteHeader } from "@/components/layout/site-header"
 import {CommitteeSection } from "@/components/committee/committee-section"
+import {SideEventsSection} from "@/components/side-events/side-events-section";
 
 export default function HomePage() {
     return (
@@ -17,6 +18,7 @@ export default function HomePage() {
         <main>
             <HeroSection />
             <AboutSection />
+            <SideEventsSection />
             <ProgramsSection />
             <SpeakersSection />
             <ThemesSection />

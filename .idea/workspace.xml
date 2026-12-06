@@ -5,7 +5,16 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="4e703b98-c61c-4ce2-867e-8205b3428b42" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/public/images/about/hi-ub-1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/images/about/hi-ub-2.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/images/about/malang-1.jpg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/public/images/about/malang-2.jpg" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pnpm-lock.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/pnpm-lock.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/about/about-section.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/about/about-section.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/components/programs/programs-section.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/src/components/programs/programs-section.tsx" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -23,7 +32,7 @@
 }</component>
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
-    &quot;url&quot;: &quot;https://github.com/yourfzz/conference-web.git&quot;,
+    &quot;url&quot;: &quot;https://github.com/mohankurnia/bricsed-2027.git&quot;,
     &quot;accountId&quot;: &quot;70c0b74c-ee82-4920-82a2-1649a98f0d1a&quot;
   }
 }</component>
@@ -40,7 +49,7 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "bricsed-frontend-v1",
+    "git-widget-placeholder": "master",
     "js.debugger.nextJs.config.created.client": "true",
     "js.debugger.nextJs.config.created.server": "true",
     "last_opened_file_path": "/Users/macbook/WebstormProjects/conference-web/public/images/speakers",
@@ -49,7 +58,7 @@
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "ts.external.directory.path": "/Users/macbook/WebstormProjects/conference-web/node_modules/typescript/lib",
+    "ts.external.directory.path": "/Users/macbook/WebstormProjects/bricsed-2027/node_modules/typescript/lib",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
@@ -60,11 +69,11 @@
       <recent name="$PROJECT_DIR$/public/logos" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/public/images/about" />
       <recent name="$PROJECT_DIR$/src/components/themes" />
       <recent name="$PROJECT_DIR$/src/components/registration" />
       <recent name="$PROJECT_DIR$/src/components/speakers" />
       <recent name="$PROJECT_DIR$/src/components/programs" />
-      <recent name="$PROJECT_DIR$/src/components/important-dates" />
     </key>
   </component>
   <component name="RunManager" selected="npm.Next.js: server-side">
@@ -98,6 +107,8 @@
       <updated>1786699208117</updated>
       <workItem from="1786699210366" duration="1251000" />
       <workItem from="1788067993623" duration="19677000" />
+      <workItem from="1796519060808" duration="53000" />
+      <workItem from="1796519118048" duration="5647000" />
     </task>
     <servers />
   </component>
