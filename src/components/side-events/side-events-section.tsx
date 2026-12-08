@@ -51,7 +51,7 @@ export function SideEventsSection() {
             id="side-events"
             className="w-full relative overflow-hidden pt-20 pb-16 md:pt-28 md:pb-24 scroll-mt-12 text-white bg-[linear-gradient(180deg,#023FFC_0%,#01269E_55%,#01112B_100%)]"
         >
-            <div className="relative flex flex-col lg:flex-row items-start justify-between gap-12 lg:gap-14">
+            <div className="relative flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-14">
                 {/* Edge-to-Edge Left Collage (Crossfades based on active accordion) */}
                 <div
                     data-aos="fade-right"
@@ -92,7 +92,7 @@ export function SideEventsSection() {
                 <div className="w-full lg:w-[57%] xl:w-[58%] px-4 sm:px-6 md:px-10 lg:pl-2 lg:pr-12 xl:pr-24 flex flex-col gap-6 md:gap-8">
                     <h2
                         data-aos="fade-up"
-                        className="font-primary italic font-semibold text-white text-2xl sm:text-3xl md:text-4xl leading-tight"
+                        className="font-primary italic font-medium text-white text-2xl sm:text-3xl md:text-4xl leading-none"
                     >
                         Side Events
                     </h2>
@@ -116,14 +116,14 @@ export function SideEventsSection() {
                                     >
                                         <div className="flex items-start gap-2.5">
                                             <span
-                                                className={`font-primary italic font-semibold text-xs sm:text-sm mt-1.5 transition-opacity ${
+                                                className={`font-primary font-medium text-xs sm:text-sm mt-1.5 leading-none transition-opacity ${
                                                     isOpen ? "text-white" : "text-white/60 group-hover:text-white/90"
                                                 }`}
                                             >
                                                 {event.number}
                                             </span>
                                             <h3
-                                                className={`font-primary italic font-semibold text-3xl sm:text-4xl md:text-[42px] leading-none transition-colors ${
+                                                className={`font-primary italic font-medium text-3xl sm:text-4xl md:text-[42px] leading-none transition-colors ${
                                                     isOpen ? "text-white" : "text-white/70 group-hover:text-white"
                                                 }`}
                                             >

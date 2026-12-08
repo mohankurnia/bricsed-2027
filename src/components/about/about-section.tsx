@@ -7,7 +7,7 @@ export function AboutSection() {
             className="w-full relative overflow-hidden bg-[#f6f6f6] py-12 md:py-20 scroll-mt-12 space-y-20 md:space-y-28"
         >
             {/* Watermark Background */}
-            <div className="pointer-events-none absolute size-180 left-1/2 top-1/6 hidden -translate-x-1/2 -translate-y-1/2 opacity-[0.07] md:block">
+            {/* <div className="pointer-events-none absolute size-180 left-1/2 top-1/6 hidden -translate-x-1/2 -translate-y-1/2 opacity-[0.07] md:block">
                 <Image
                     src="/logos/bricsed-mark.png"
                     alt=""
@@ -15,7 +15,7 @@ export function AboutSection() {
                     height={2000}
                     className="h-auto w-full"
                 />
-            </div>
+            </div> */}
 
             {/* 1. About BRICSED 2027 */}
             <div className="mx-auto max-w-7xl px-4 sm:px-6 md:px-10 lg:px-12 relative flex items-center justify-between flex-col md:flex-row gap-8 lg:gap-12">
@@ -58,7 +58,7 @@ export function AboutSection() {
             </div>
 
             {/* 2. About The International Relations (IR) Study Program, Universitas Brawijaya */}
-            <div className="relative flex flex-col lg:flex-row items-start justify-between gap-10 lg:gap-12">
+            <div className="relative mb-20 flex flex-col lg:flex-row items-center justify-between gap-10 lg:gap-12">
                 {/* Edge-to-Edge Left Collage */}
                 <div
                     data-aos="fade-right"
@@ -87,10 +87,10 @@ export function AboutSection() {
                 {/* Text Content (Right, Aligned to max-w-7xl Edge) */}
                 <div className="w-full lg:w-[56%] xl:w-[57%] px-4 sm:px-6 md:px-10 lg:pl-2 lg:pr-[max(3rem,calc((100vw-80rem)/2+3rem))] flex flex-col gap-4">
                     <div data-aos="fade-up">
-                        <h3 className="inline-block pr-2 font-primary italic font-semibold leading-tight text-gradient-blue text-2xl sm:text-3xl md:text-4xl">
+                        <h3 className="inline-block pr-2 font-primary italic font-medium leading-none text-gradient-blue text-2xl sm:text-3xl md:text-4xl">
                             About
                         </h3>
-                        <p className="font-primary italic font-semibold leading-tight text-[#11990A] text-2xl sm:text-3xl md:text-4xl">
+                        <p className="font-primary italic font-medium leading-none text-[#11990A] text-2xl sm:text-3xl md:text-4xl">
                             The International Relations (IR)
                             <br className="hidden sm:inline" /> Study Program, Universitas Brawijaya
                         </p>
@@ -102,7 +102,7 @@ export function AboutSection() {
                         </p>
                         <p data-aos="fade-up" data-aos-delay="200">
                             Academic activities are supported by faculty members advancing the field of International Relations through the implementation of the Three Pillars of Higher Education (Tri Dharma Perguruan Tinggi). Knowledge development is organized into five clusters:{" "}
-                            <b className="font-bold box-decoration-clone text-gradient-blue">
+                            <b className="font-bold box-decoration-clone text-gray-800 bg-gradient-to-r from-[#11990A]/80 to-[#11990A]/40">
                                 International Security, International Trade Economics, International Development Economics, Diplomacy and Foreign Policy, and Transnationalism.
                             </b>{" "}
                             Leveraging these academic strengths, the International Relations Study Program at Universitas Brawijaya strives to produce critical-thinking, globally-minded graduates capable of making meaningful contributions to addressing contemporary international issues and challenges.
@@ -112,12 +112,12 @@ export function AboutSection() {
             </div>
 
             {/* 3. About Malang */}
-            <div className="relative flex flex-col lg:flex-row items-start justify-between gap-10 lg:gap-12">
+            <div className="relative flex flex-col lg:flex-row items-center justify-between gap-10 lg:gap-12">
                 {/* Text Content (Left on Desktop, Second on Mobile) */}
                 <div className="w-full lg:w-[56%] xl:w-[57%] order-2 lg:order-1 px-4 sm:px-6 md:px-10 lg:pr-2 lg:pl-[max(3rem,calc((100vw-80rem)/2+3rem))] flex flex-col gap-4">
                     <h3
                         data-aos="fade-up"
-                        className="inline-block pr-2 font-primary italic font-semibold leading-tight text-2xl sm:text-3xl md:text-4xl"
+                        className="inline-block pr-2 font-primary italic font-medium leading-none text-2xl sm:text-3xl md:text-4xl"
                     >
                         <span className="inline-block pr-1 text-gradient-blue">About</span>{" "}
                         <span className="text-[#11990A]">Malang</span>
