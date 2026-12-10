@@ -2,7 +2,7 @@ export const conferenceDates = [
     {
         date: "7 September - 1 December 2026",
         title: "Call for Papers EXTENDED",
-        status: "now"
+        status: "closed"
     },
     // {
     //     date: "31 October 2026",
@@ -17,7 +17,7 @@ export const conferenceDates = [
     {
         date: "5 - 26 November 2026",
         title: "Early Bird Payment Registration",
-        status: "not yet"
+        status: "closed"
     },
     {
         date: "27 November - 26 December 2026",
@@ -43,8 +43,8 @@ export const conferenceDates = [
 
 export const competitionDates = [
     {
-        date: "10 September - 27 November 2026",
-        title: "Student Paper Submission",
+        date: "10 September - 11 Desember 2026",
+        title: "Student Paper Submission EXTENDED",
         status: "now"
     },
     // {

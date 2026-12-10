@@ -1,11 +1,17 @@
 type DateItem = {
     date: string
     title: string
-    status: "now" | "not yet"
+    status: "now" | "closed" | "not yet"
 }
 
 type DateListProps = {
     items: DateItem[]
+}
+
+const statusStyles: Record<DateItem["status"], string> = {
+    now: "bricsed-gradient",
+    closed: "bricsed-gradient-red",
+    "not yet": "hidden",
 }
 
 export function DateList({
@@ -32,13 +38,14 @@ export function DateList({
                     </p>
 
                     <p className={`
-                        ${item.status === "now" ? "block" : "hidden"}
+                        ${statusStyles[item.status]}
                         col-span-2 md:col-span-1
-                        text-xl font-bold text-white text-center
-                        px-4 py-2 justify-center items-center rounded-full 
-                        bricsed-gradient shadow-[inset_0px_8px_60px_rgba(0,0,0,.3)]
+                        flex justify-center items-center
+                        text-sm md:text-base lg:text-lg font-bold text-white text-center whitespace-nowrap
+                        px-3 py-2 rounded-full
+                        shadow-[inset_0px_8px_60px_rgba(0,0,0,.3)]
                     `}>
-                            NOW
+                        {item.status.toUpperCase()}
                     </p>
                 </div>
             ))}

@@ -53,6 +53,16 @@ body {
             );
 }
 
+.bricsed-gradient-red {
+    background:
+            linear-gradient(
+                    180deg,
+                    #310000 0%,
+                    #940505 54%,
+                    #ff0606 100%
+            );
+}
+
 .section-container {
     width: min(1240px, calc(100% - 40px));
     margin-inline: auto;

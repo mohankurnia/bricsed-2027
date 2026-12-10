@@ -26,7 +26,7 @@ export function ImportantDatesSection() {
                     <DateList
                         items={conferenceDates.map((item) => ({
                             ...item,
-                            status: item.status as "now" | "not yet",
+                            status: item.status as "now" | "closed" | "not yet",
                         }))}
                     />
                 </div>
@@ -44,7 +44,7 @@ export function ImportantDatesSection() {
                     <DateList
                         items={competitionDates.map((item) => ({
                             ...item,
-                            status: item.status as "now" | "not yet",
+                            status: item.status as "now" | "closed" | "not yet",
                         }))}
                     />
                 </div>
