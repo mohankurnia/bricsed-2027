@@ -159,4 +159,19 @@ export const strategicPartners = [
         label: "Institut Hijau Indonesia",
         logo: "/sponsors/institut-hijau-indonesia.png"
     },
+    {
+        id: "strategic-partner-5",
+        label: "Cakap",
+        logo: "/sponsors/cakap.png"
+    },
+    {
+        id: "strategic-partner-6",
+        label: "Gumps AI",
+        logo: "/sponsors/gumpai_resized.png"
+    },
+    {
+        id: "strategic-partner-7",
+        label: "Linggar Prabangkara",
+        logo: "/sponsors/linggar_resized.png"
+    },
 ]
