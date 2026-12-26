@@ -84,7 +84,7 @@ const pricingTabs = [
     {
         label: "Regular Wave Conference",
         title: "Regular Wave Conference",
-        date: "27 November - 26 December 2026",
+        date: "27 November - 5 January 2027",
         program: "International Conference",
         items: conferenceRegistrationRegularWave,
     },

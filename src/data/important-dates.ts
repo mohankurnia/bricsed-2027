@@ -20,8 +20,8 @@ export const conferenceDates = [
         status: "closed"
     },
     {
-        date: "27 November - 26 December 2026",
-        title: "Regular Wave Payment Registration",
+        date: "27 November - 5 January 2027",
+        title: "Regular Wave Payment Registration EXTENDED",
         status: "now"
     },
     {
@@ -45,7 +45,7 @@ export const competitionDates = [
     {
         date: "10 September - 11 Desember 2026",
         title: "Student Paper Submission EXTENDED",
-        status: "now"
+        status: "closed"
     },
     // {
     //     date: "10 November 2026",
@@ -60,7 +60,7 @@ export const competitionDates = [
     {
         date: "23 January 2027",
         title: "Presentation Submission Deadline",
-        status: "not yet"
+        status: "now"
     },
     {
         date: "31 January 2027",
