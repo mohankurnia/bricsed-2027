@@ -18,7 +18,7 @@ export const internationalConference = {
     date: 
         "30 - 31 January 2027",
 
-    registration_link: "https://bit.ly/SubmitAbstractBRICSED",
+    registration_link: "https://forms.gle/dCBLyTe6okp7FMBr6",
 
     guidelines: "https://bit.ly/4jGDLPk"
 }
